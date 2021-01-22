@@ -15,8 +15,8 @@
 ![](https://d2gg6r00gcsudy.cloudfront.net/img/f/charts.jpg)                      	
 
 To examine our implementation in this project we had to test and compare our project to two other implementations:
-1. Our previous project whose goal in the first part was to implement a weighted directed graph in Java[1].
-2. NetworkX implementation[2].
+1. Our previous project whose goal in the first part was to implement a weighted directed graph in Java[[1]](https://github.com/Lioo7/OOP_Ex2-Pokmon_game).
+2. NetworkX implementation[[2]](https://networkx.org/).
 
 
 ### The functions that have been tested:
@@ -31,7 +31,7 @@ To examine our implementation in this project we had to test and compare our pro
 
 We loaded six different graphs in JSON format from the data directory and tested those three functions multiple times
 on random inputs, then we calculated the average result of each function of each implementation.
-Then all the data that we collected moved automatically to the chart generator that we built(using matplotlib library[3]).
+Then all the data that we collected moved automatically to the chart generator that we built(using matplotlib library[[3]](https://matplotlib.org/)).
 The generator makes six-bar chart tables that visualize the data.
 
 
