@@ -1,5 +1,5 @@
 The GraphAlgoInterface interface is implemented in GraphAlgo class.<br/>
-The Graph_Algo object contains a graph to activate the algorithms:**<br/>
+The Graph_Algo object contains a graph to activate the algorithms:<br/>
 
 | Object | Description |
 | --- | --- |
@@ -22,14 +22,14 @@ The Graph_Algo object contains a graph to activate the algorithms:**<br/>
 ## About the algorithms:
  
 ### Dijkstra
-Dijkstra's[1] algorithm is an algorithm for finding the shortest paths between nodes in a graph.
+Dijkstra's[[1]](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) algorithm is an algorithm for finding the shortest paths between nodes in a graph.
 For a given source node in the graph, the algorithm finds the shortest path between that node and every other.
 
 ![](https://thumbs.gfycat.com/DopeyArtisticFinnishspitz-size_restricted.gif)
 
 
 ### BFS
-The Breadth-first search (BFS)[2] is an algorithm for traversing or searching tree or graph data structures.
+The Breadth-first search (BFS)[[2]](https://en.wikipedia.org/wiki/Breadth-first_search) is an algorithm for traversing or searching tree or graph data structures.
 It starts at the given node in the graph and explores all of the neighbor nodes at the present depth prior
 to move on to the nodes at the next depth level.
 
