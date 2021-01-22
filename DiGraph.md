@@ -1,4 +1,4 @@
-This class represents a directional weighted graph[1].<br/>
+This class represents a directional weighted graph[[1]](https://en.wikipedia.org/wiki/Directed_graph).<br/>
 It supports over 10^6 vertices, with an average degree of 10.<br/>
 The nodes and the edges are implemented in a data structure – Dictionary.<br/>
 
