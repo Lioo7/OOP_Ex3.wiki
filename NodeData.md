@@ -1,4 +1,4 @@
-This class represents the data of a node(vertex[1]) in a directed weighted graph.
+This class represents the data of a node(vertex[[1]](https://en.wikipedia.org/wiki/Vertex_(geometry))) in a directed weighted graph.
 
 ![](https://www.montereyinstitute.org/courses/DevelopmentalMath/COURSE_TEXT2_RESOURCE/U19_L1_T3_text_final_3_files/image001.gif)
 
